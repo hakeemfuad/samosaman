@@ -382,10 +382,10 @@
     /* The hero, product and catering panels share one desktop height. */
     .home-page { --home-panel-height: max(540px, calc(100svh - 132px)); }
     .home-page .home-frame > :is(.home-fresh, .home-hero, .home-catering) { height: var(--home-panel-height); }
-    /* Keep more of the desktop photo visible below a shorter top fade. */
-    .home-page .home-frame > .home-fresh { --home-photo-offset: 0px; }
-    .home-page .home-fresh-photo { object-position: center 30%; }
-    .home-page .home-fresh-fade { height: 40px; }
+    /* Move the desktop photo crop up and show its natural top edge. */
+    .home-page .home-frame > .home-fresh { --home-photo-offset: -64px; }
+    .home-page .home-fresh-photo { height: calc(100% - var(--home-photo-offset)); object-position: center 30%; }
+    .home-page .home-fresh-fade { display: none; }
     .home-page .home-fresh-copy { padding-top: 96px; }
     .home-page .home-frame > .home-hero {
         display: flex;

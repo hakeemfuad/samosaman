@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="27 20 412 363">
+  <!-- The samosa outline is traced from the SamosaMan logo.
+       The diagonal edge continues behind the two hands in the original. -->
+  <path fill="#d9593c" d="M29 82C28 58 48 49 73 44C114 36 153 35 199 32
+    C245 28 287 33 332 30C350 29 370 22 389 21C407 20 410 35 408 53
+    C404 88 409 116 414 145C422 191 424 246 429 293L436 354
+    C438 371 435 379 418 380C392 382 369 368 346 352
+    C275 303 202 251 134 194C100 166 72 141 47 114C37 104 30 94 29 82Z"/>
+</svg>

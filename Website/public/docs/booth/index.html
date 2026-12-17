@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#182424">
+  <title>SamosaMan · Booth Lab</title>
+  <meta name="description" content="Explore the existing SamosaMan booth and the Deep fried option in 3D.">
+  <link rel="stylesheet" href="style.css?v=20261108-booth-dialog">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<main>
+<section id="explore" class="explorer" aria-label="Interactive booth study">
+<div id="viewport" tabindex="0" aria-label="3D booth. Drag to rotate. Scroll, pinch, or use zoom buttons to zoom. Use arrow keys to rotate and hotspot buttons to inspect.">
+<div class="viewport-label">
+<span id="mode-caption">Our current setup-- reconstructed</span>
+</div>
+<div id="loading">Building your booth…</div>
+<div id="hotspots" aria-label="Select booth components">
+</div>
+<button id="concept-toggle" class="concept-switch" type="button" aria-label="Deep fried booth" aria-pressed="false" title="Switch to Deep fried">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+<path class="bulb-glass" d="M9 17h6v-.4c0-1 .5-2 1.3-2.7a6 6 0 1 0-8.6 0c.8.7 1.3 1.7 1.3 2.7V17Z"/>
+<path class="bulb-filament" d="m10 10 2 2 2-2m-2 2v5"/>
+<path d="M9 19.5h6m-5 2.5h4"/>
+</svg>
+</button>
+<div class="zoom-tools" role="group" aria-label="Zoom and reset controls">
+<div class="zoom-buttons">
+<button id="zoom-in" aria-label="Zoom in" title="Zoom in">＋</button>
+<button id="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+</div>
+<button id="reset" aria-label="Reset view" title="Reset view">↺</button>
+</div>
+<p id="interaction-hint" class="interaction-hint">Select + for a closer look.</p>
+<div class="scene-footer">
+<span>↔ Drag to orbit <i>·</i> Scroll / pinch to zoom</span>
+</div>
+</div>
+</section>
+</main>
+<script type="module" src="app.js?v=20261108-booth-dialog"></script>
+</body>
+</html>

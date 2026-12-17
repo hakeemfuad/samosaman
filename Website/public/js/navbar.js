@@ -30,8 +30,8 @@
       <div class="nav-links">
         <a class="nav-link" href="https://order.online/business/25346139">Menu</a>
         <a class="nav-link" href="https://order.online/business/25346139?delivery=true">Delivery</a>
-        <a class="nav-link" href="rewards-signup.html">Rewards</a>
         <a class="nav-link" href="catering.html">Catering</a>
+        <a class="nav-link" href="docs.html">Docs</a>
       </div>
       <span class="nav-spacer"></span>
       <button class="btn btn-glass circle circle-quiet is-auth-pending" id="nav-user-btn" type="button" aria-label="My account" aria-busy="true" disabled>
@@ -51,8 +51,8 @@
       <div class="dropdown shelf" id="mobile-menu-overlay" hidden>
         <a href="https://order.online/business/25346139">Menu</a>
         <a href="https://order.online/business/25346139?delivery=true">Delivery</a>
-        <a href="rewards-signup.html">Rewards</a>
         <a href="catering.html">Catering</a>
+        <a href="docs.html">Docs</a>
         ${orderControl('btn btn-tint')}
       </div>
     </nav>
@@ -235,15 +235,10 @@
         document.body.insertAdjacentHTML('beforeend', cartDrawerHTML);
     }
 
-    // Keep the same active section on the location and signed-in rewards pages.
+    // Mark links that point to the current local page.
     const currentPath = window.location.pathname.split('/').pop() || 'index.html';
-    const currentSection = {
-        'menu.html': 'https://order.online/business/25346139',
-        'rewards.html': 'rewards-signup.html',
-        'myaccount.html': 'rewards-signup.html',
-    }[currentPath] || currentPath;
     placeholder?.querySelectorAll('.nav-links a, .dropdown a:not(.btn)').forEach(link => {
-        if (link.getAttribute('href') === currentSection) link.setAttribute('aria-current', 'page');
+        if (link.getAttribute('href') === currentPath) link.setAttribute('aria-current', 'page');
     });
 
     if (window.lucide) window.lucide.createIcons();
