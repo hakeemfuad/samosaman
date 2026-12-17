@@ -3,14 +3,14 @@
 
 const BRANCH_CONFIG = {
   Burlington: {
-    lat: 44.4759,
-    lng: -73.2121,
+    lat: 44.5357,
+    lng: -73.2482,
     phone: '(802)-881-7607',
     displayName: 'Burlington, VT'
   }
 };
 
-const DELIVERY_RADIUS_MILES = 15;
+const DELIVERY_RADIUS_MILES = 16;
 
 // Google Maps API Key - Replace with your actual key
 const GOOGLE_MAPS_API_KEY = 'AIzaSyD5voQI-AKGFVikvRXX_fLKJB4UtGgkr-4';

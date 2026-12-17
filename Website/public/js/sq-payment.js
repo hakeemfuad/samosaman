@@ -116,7 +116,7 @@ async function checkDeliveryDistance(address, city, state, zip, branch) {
     if (!coords) return;
 
     const miles = haversineDistanceMiles(coords.lat, coords.lon, branchInfo.lat, branchInfo.lng);
-    const radiusMiles = window.DELIVERY_RADIUS_MILES || 15;
+    const radiusMiles = window.DELIVERY_RADIUS_MILES || 16;
 
     if (miles > radiusMiles) {
         throw new Error(
